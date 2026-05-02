@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rangam Grand - Experience premium comfort, trust, and quality in Dharmavaram, Andhra Pradesh. Rated 4.7 stars.">
+    <title>Rangam Grand | Premium Comfort & Stay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <h1>Rangam<span>Grand</span></h1>
+            </a>
+            <nav class="nav-links">
+                <a href="#about">About</a>
+                <a href="#rooms">Rooms</a>
+                <a href="#features">Features</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary cta-btn">Book Now</a>
+                <button class="menu-toggle" id="mobile-menu" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-overlay" id="mobile-overlay">
+        <nav class="mobile-nav-links">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#rooms" class="mobile-link">Rooms</a>
+            <a href="#features" class="mobile-link">Features</a>
+            <a href="#gallery" class="mobile-link">Gallery</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="assets/images/hero_hotel.png" alt="Rangam Grand Exterior">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text-wrapper reveal-up">
+                <div class="badge">A 4.7 Star Experience</div>
+                <h2 class="hero-title">Experience Premium Comfort at Rangam Grand</h2>
+                <p class="hero-subtitle">Your trusted sanctuary of elegance, quality, and unforgettable experiences in Dharmavaram.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary btn-large">Book Now</a>
+                    <a href="#rooms" class="btn btn-secondary btn-large">Explore Rooms</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container about-container">
+            <div class="about-content reveal-left">
+                <h3 class="section-heading">Our Brand Story</h3>
+                <h4 class="section-subheading">A Legacy of Trust & Hospitality</h4>
+                <p>Welcome to Rangam Grand, where every detail is crafted with your comfort in mind. Nestled in the heart of Dharmavaram, we have built a reputation for excellence, offering our guests an unparalleled blend of modern luxury and warm, authentic hospitality.</p>
+                <p>Rated 4.7 by over 149 delighted guests, we are more than just a hotel—we are your home away from home. From our meticulously designed suites to our personalized services, we ensure every moment of your stay is remarkable.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number">4.7</span>
+                        <span class="stat-label">Guest Rating</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">149+</span>
+                        <span class="stat-label">Happy Reviews</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image reveal-right">
+                <img src="assets/images/reception_gallery.png" alt="Rangam Grand Reception Lobby">
+                <div class="image-accent"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms / Services Section -->
+    <section class="rooms section bg-light" id="rooms">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h3 class="section-heading">Accommodations</h3>
+                <h4 class="section-subheading">Comfort Meets Elegance</h4>
+                <p class="header-desc">Discover our range of meticulously designed rooms tailored to provide you with the utmost comfort and relaxation.</p>
+            </div>
+            <div class="grid rooms-grid">
+                <!-- Room Card 1 -->
+                <div class="card room-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/room_premium.png" alt="Premium Suite">
+                        <div class="card-badge">Premium</div>
+                    </div>
+                    <div class="card-content">
+                        <h5 class="card-title">Premium Suite</h5>
+                        <p class="card-desc">Indulge in luxury with our spacious premium suites, featuring plush king-size beds, modern decor, and top-tier amenities.</p>
+                        <div class="card-footer">
+                            <div class="price">From <span>₹3,654</span> / night</div>
+                            <a href="#contact" class="btn btn-outline">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Room Card 2 -->
+                <div class="card room-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/room_deluxe.png" alt="Deluxe Room">
+                    </div>
+                    <div class="card-content">
+                        <h5 class="card-title">Deluxe Room</h5>
+                        <p class="card-desc">Perfect for both business and leisure, offering a serene atmosphere with natural lighting and elegant furnishings.</p>
+                        <div class="card-footer">
+                            <div class="price">From <span>₹3,101</span> / night</div>
+                            <a href="#contact" class="btn btn-outline">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Why Choose Us -->
+    <section class="features section" id="features">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h3 class="section-heading">Why Choose Us</h3>
+                <h4 class="section-subheading">Unmatched Quality & Experience</h4>
+            </div>
+            <div class="grid features-grid">
+                <div class="feature-box reveal-up" style="transition-delay: 0.1s;">
+                    <div class="icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h5 class="feature-title">Trusted Excellence</h5>
+                    <p>Highly rated by our guests for providing a secure, reliable, and premium stay experience.</p>
+                </div>
+                <div class="feature-box reveal-up" style="transition-delay: 0.2s;">
+                    <div class="icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z"/></svg>
+                    </div>
+                    <h5 class="feature-title">Premium Comfort</h5>
+                    <p>Every element in our rooms is designed to ensure you enjoy the highest level of comfort.</p>
+                </div>
+                <div class="feature-box reveal-up" style="transition-delay: 0.3s;">
+                    <div class="icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <h5 class="feature-title">Exceptional Quality</h5>
+                    <p>From impeccable room service to top-tier amenities, quality is at the core of what we do.</p>
+                </div>
+                <div class="feature-box reveal-up" style="transition-delay: 0.4s;">
+                    <div class="icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <h5 class="feature-title">Prime Location</h5>
+                    <p>Conveniently located in Siva Nagar, making sightseeing and getting around Dharmavaram effortless.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section bg-navy" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal-up text-center">
+                <h3 class="section-heading text-white">What Our Guests Say</h3>
+                <p class="header-desc text-white-muted">Don't just take our word for it. Read verified reviews from our valued guests.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Excellent hotel with great amenities. The rooms were spotless, and the service was beyond expectation. Highly recommend for a comfortable stay in Dharmavaram!"</p>
+                    <div class="reviewer">
+                        <div class="avatar">V</div>
+                        <div class="reviewer-info">
+                            <h6>Verified Guest</h6>
+                            <span>Google Review</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"The premium suite was fantastic. Great value for the price, right in the heart of the city. Will definitely stay here again next time I visit."</p>
+                    <div class="reviewer">
+                        <div class="avatar">S</div>
+                        <div class="reviewer-info">
+                            <h6>Verified Guest</h6>
+                            <span>Google Review</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up" style="transition-delay: 0.3s;">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Absolutely loved the ambiance and the courteous staff. The attention to detail is impressive. A true 5-star experience at reasonable rates."</p>
+                    <div class="reviewer">
+                        <div class="avatar">A</div>
+                        <div class="reviewer-info">
+                            <h6>Verified Guest</h6>
+                            <span>Google Review</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h3 class="section-heading">Our Gallery</h3>
+                <h4 class="section-subheading">A Glimpse of Perfection</h4>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal-up">
+                    <img src="assets/images/hero_hotel.png" alt="Hotel Exterior">
+                    <div class="gallery-overlay"><span>Exterior</span></div>
+                </div>
+                <div class="gallery-item reveal-up" style="transition-delay: 0.1s;">
+                    <img src="assets/images/room_premium.png" alt="Premium Suite">
+                    <div class="gallery-overlay"><span>Premium Suite</span></div>
+                </div>
+                <div class="gallery-item reveal-up" style="transition-delay: 0.2s;">
+                    <img src="assets/images/reception_gallery.png" alt="Reception Lobby">
+                    <div class="gallery-overlay"><span>Reception</span></div>
+                </div>
+                <div class="gallery-item reveal-up" style="transition-delay: 0.3s;">
+                    <img src="assets/images/room_deluxe.png" alt="Deluxe Room">
+                    <div class="gallery-overlay"><span>Deluxe Room</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section bg-light" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info reveal-left">
+                    <h3 class="section-heading">Get In Touch</h3>
+                    <h4 class="section-subheading">We're Here to Help</h4>
+                    <p>Ready to book your stay or have any questions? Reach out to us, and our friendly staff will assist you promptly.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <h5>Call Us</h5>
+                                <p><a href="tel:08886580601">088865 80601</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <h5>Location</h5>
+                                <p>10-2-2-9 Chalimi road, Chakravarty theater road, Keshava Nagar, Siva Nagar, Dharmavaram, Andhra Pradesh 515671</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div>
+                                <h5>Check-in / Check-out</h5>
+                                <p>12:00 PM / 12:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map reveal-right">
+                    <!-- Placeholder map embed, designed elegantly -->
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15330.490798246327!2d77.7126!3d14.4172!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTTCsDI1JzAxLjkiTiA3N8KwNDInNDUuNCJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-navy text-white">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2 class="logo text-white">Rangam<span>Grand</span></h2>
+                    <p class="footer-desc">Your trusted destination for premium comfort and unforgettable experiences in Dharmavaram.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                        <a href="#" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                        <a href="#" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#rooms">Rooms & Rates</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h5>Reservations</h5>
+                    <p>Contact us directly to ensure the best rates and personalized service.</p>
+                    <a href="tel:08886580601" class="btn btn-outline-light btn-block mt-3">Call: 088865 80601</a>
+                    <a href="http://rangamgrand.in" target="_blank" class="btn btn-outline-light btn-block mt-2">Visit Official Site</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rangam Grand. All rights reserved.</p>
+                <div class="rating-badge">
+                    <span>Google Rating 4.7 ★</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA -->
+    <div class="mobile-sticky-cta">
+        <a href="tel:08886580601" class="btn btn-primary">Call Now</a>
+        <a href="#rooms" class="btn btn-secondary">Book Room</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
